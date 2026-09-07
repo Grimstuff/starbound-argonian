@@ -15,8 +15,8 @@
   "humanDescription" : "A bongo drum!",
   "hylotlDescription" : "A crude instrument, but I suppose the depends on the player.",
   "novakidDescription" : "A dang old drum.",
-  "argonianDescription" : "I've heard drums like these used in village dances before.",
-  "dunmerDescription" : "A drum Argonians use to make thier 'music.",
+  "argonianDescription" : "Drums like these are used in village dances.",
+  "dunmerDescription" : "A drum Argonians use to make thier 'music'.",
   "khajiitDescription" : "Khakiit would like to play.",  
 
   "inventoryIcon" : "argoniandrumicon.png",

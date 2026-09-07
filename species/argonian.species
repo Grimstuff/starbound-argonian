@@ -4,12 +4,12 @@
 	"charCreationTooltip" : {
 		"title" : "argonian",
 		"subTitle" : "Hs",
-		"description" : "Argonians are a race of reptilian people native to the Black Marsh region of their native planet Nirn. Enigmatic and intelligent, they possess many natural abilities that suit their swampy homeland."
+		"description" : "Argonians are a race of reptilian people native to the Black Marsh region of the planet Nirn. Enigmatic and intelligent, they possess many natural abilities that suit their swampy homeland."
 	},
 	
 	"nameGen" : [ "/species/jelmalenamegen.config:names", "/species/jelfemalenamegen.config:names" ],
 	"ouchNoises" : [ "/sfx/humanoid/floranhurt_male1.ogg", "/sfx/humanoid/floranhurt_female1.ogg" ],
-	"charGenTextLabels" : [ "Scale colour", "Horn style", "Shirt", "Legwear", "Belly colour", "Feather color", "Shirt color", "Legwear colour", "ARGONIAN", "Personality" ],
+	"charGenTextLabels" : [ "Scale color", "Horn style", "Shirt", "Legwear", "Belly color", "Feather color", "Shirt color", "Legwear colour", "ARGONIAN", "Personality" ],
 	"skull" : "/humanoid/argonian/dead.png",
 	"effectDirectives" : "?replace=FEFFFFFF=FFFFFFFF?replace=9bd4ffFF=8af062FF?replace=31a6ffFF=40bf21FF",
 	"defaultBlueprints" : {
@@ -173,34 +173,34 @@
 		}
 	  ],
 	  "bodyColor" : [ // main, lightshade, midshade, darkshade
-		{ "e0975c" : "773628", "c0824f" : "692212", "a85636" : "7a2d1c", "6f2919" : "53180b" }, //dark rust
-		{ "e0975c" : "8a8239", "c0824f" : "767031", "a85636" : "615c28", "6f2919" : "3c3919" }, //olive
-		{ "e0975c" : "469d32", "c0824f" : "3c862b", "a85636" : "316d23", "6f2919" : "1e4316" }, //green
-		{ "e0975c" : "4978e4", "c0824f" : "3e65c4", "a85636" : "2664ad", "6f2919" : "0e4774" }, //dark blue
-		{ "e0975c" : "d11414", "c0824f" : "b21111", "a85636" : "920e0e", "6f2919" : "5a0909" }, //red
-		{ "e0975c" : "ea8053", "c0824f" : "e5622a", "a85636" : "c64d19", "6f2919" : "792f0f" }, //orange
-		{ "e0975c" : "985f79", "c0824f" : "825268", "a85636" : "6f3e5c", "6f2919" : "48233d" }, //purple
-		{ "e0975c" : "92562c", "c0824f" : "7d4926", "a85636" : "673c1f", "6f2919" : "3f2513" }, //brown
-		{ "e0975c" : "a6a6a6", "c0824f" : "919191", "a85636" : "7b7b7b", "6f2919" : "545454" }, //white
-		{ "e0975c" : "545454", "c0824f" : "484848", "a85636" : "3b3b3b", "6f2919" : "242424" }, //black
-		{ "e0975c" : "bca18c", "c0824f" : "a38c79", "a85636" : "8c6e62", "6f2919" : "5e453f" }, //khaki
-		{ "e0975c" : "c54441", "c0824f" : "b33e37", "a85636" : "9b322f", "6f2919" : "742723" }, //coral red
-		{ "e0975c" : "7388B3", "c0824f" : "6277A8", "a85636" : "536997", "6f2919" : "415176" } //slate blue
+		{ "e0975c" : "773628", "c0824f" : "692212", "a85636" : "7a2d1c", "6f2919" : "53180b" }, 	//dark rust
+		{ "e0975c" : "8a8239", "c0824f" : "767031", "a85636" : "615c28", "6f2919" : "3c3919" }, 	//olive
+		{ "e0975c" : "469d32", "c0824f" : "3c862b", "a85636" : "316d23", "6f2919" : "1e4316" }, 	//green
+		{ "e0975c" : "4978e4", "c0824f" : "3e65c4", "a85636" : "2664ad", "6f2919" : "0e4774" }, 	//dark blue
+		{ "e0975c" : "d11414", "c0824f" : "b21111", "a85636" : "920e0e", "6f2919" : "5a0909" }, 	//red
+		{ "e0975c" : "ea8053", "c0824f" : "e5622a", "a85636" : "c64d19", "6f2919" : "792f0f" }, 	//orange
+		{ "e0975c" : "985f79", "c0824f" : "825268", "a85636" : "6f3e5c", "6f2919" : "48233d" }, 	//purple
+		{ "e0975c" : "92562c", "c0824f" : "7d4926", "a85636" : "673c1f", "6f2919" : "3f2513" }, 	//brown
+		{ "e0975c" : "a6a6a6", "c0824f" : "919191", "a85636" : "7b7b7b", "6f2919" : "545454" }, 	//white
+		{ "e0975c" : "545454", "c0824f" : "484848", "a85636" : "3b3b3b", "6f2919" : "242424" }, 	//black
+		{ "e0975c" : "bca18c", "c0824f" : "a38c79", "a85636" : "8c6e62", "6f2919" : "5e453f" }, 	//khaki
+		{ "e0975c" : "c54441", "c0824f" : "b33e37", "a85636" : "9b322f", "6f2919" : "742723" }, 	//coral red
+		{ "e0975c" : "7388B3", "c0824f" : "6277A8", "a85636" : "536997", "6f2919" : "415176" } 		//slate blue
 	  ],
 	  "undyColor" : [ // main, midshade, darkshade, highlight
-		{ "dc1f00" : "d11414", "be1b00" : "920e0e", "951500" : "5a0909", "f32200" : "e43737"  }, //red
-		{ "dc1f00" : "8a8239", "be1b00" : "615c28", "951500" : "3c3919", "f32200" : "a89e47"  }, //olive
-		{ "dc1f00" : "469d32", "be1b00" : "316d23", "951500" : "1e4316", "f32200" : "61d147"  }, //green
-		{ "dc1f00" : "4978e4", "be1b00" : "2664ad", "951500" : "0e4774", "f32200" : "6c97fa"  }, //dark blue
-		{ "dc1f00" : "7a2d1c", "be1b00" : "692212", "951500" : "53180b", "f32200" : "7e3524"  }, //dark rust
-		{ "dc1f00" : "ea8053", "be1b00" : "c64d19", "951500" : "792f0f", "f32200" : "fa976d"  }, //orange
-		{ "dc1f00" : "985f79", "be1b00" : "6f3e5c", "951500" : "48233d", "f32200" : "bc859e"  }, //purple
-		{ "dc1f00" : "92562c", "be1b00" : "673c1f", "951500" : "3f2513", "f32200" : "ad6e42"  }, //brown
-		{ "dc1f00" : "a6a6a6", "be1b00" : "7b7b7b", "951500" : "545454", "f32200" : "c2c2c2"  }, //white
-		{ "dc1f00" : "545454", "be1b00" : "3b3b3b", "951500" : "242424", "f32200" : "717171"  }, //black
-		{ "dc1f00" : "bca18c", "be1b00" : "8c6e62", "951500" : "5e453f", "f32200" : "d8bca7"  }, //khaki
-		{ "dc1f00" : "c54441", "be1b00" : "9b322f", "951500" : "742723", "f32200" : "dc4d49"  }, //coral red
-		{ "dc1f00" : "7388B3", "be1b00" : "536997", "951500" : "415176", "f32200" : "859dce"  } //slate blue
+		{ "dc1f00" : "d11414", "be1b00" : "920e0e", "951500" : "5a0909", "f32200" : "e43737"  }, 	//red
+		{ "dc1f00" : "8a8239", "be1b00" : "615c28", "951500" : "3c3919", "f32200" : "a89e47"  }, 	//olive
+		{ "dc1f00" : "469d32", "be1b00" : "316d23", "951500" : "1e4316", "f32200" : "61d147"  }, 	//green
+		{ "dc1f00" : "4978e4", "be1b00" : "2664ad", "951500" : "0e4774", "f32200" : "6c97fa"  }, 	//dark blue
+		{ "dc1f00" : "7a2d1c", "be1b00" : "692212", "951500" : "53180b", "f32200" : "7e3524"  }, 	//dark rust
+		{ "dc1f00" : "ea8053", "be1b00" : "c64d19", "951500" : "792f0f", "f32200" : "fa976d"  }, 	//orange
+		{ "dc1f00" : "985f79", "be1b00" : "6f3e5c", "951500" : "48233d", "f32200" : "bc859e"  }, 	//purple
+		{ "dc1f00" : "92562c", "be1b00" : "673c1f", "951500" : "3f2513", "f32200" : "ad6e42"  }, 	//brown
+		{ "dc1f00" : "a6a6a6", "be1b00" : "7b7b7b", "951500" : "545454", "f32200" : "c2c2c2"  }, 	//white
+		{ "dc1f00" : "545454", "be1b00" : "3b3b3b", "951500" : "242424", "f32200" : "717171"  }, 	//black
+		{ "dc1f00" : "bca18c", "be1b00" : "8c6e62", "951500" : "5e453f", "f32200" : "d8bca7"  }, 	//khaki
+		{ "dc1f00" : "c54441", "be1b00" : "9b322f", "951500" : "742723", "f32200" : "dc4d49"  }, 	//coral red
+		{ "dc1f00" : "7388B3", "be1b00" : "536997", "951500" : "415176", "f32200" : "859dce"  } 	//slate blue
 	  ],
 	  "hairColor" : [ // light, dark, "bodycolor"
 		{ "09b700" : "cb0001", "079300" : "af0001", "e0975c" : "d11414", "c0824f" : "b21111", "a85636" : "920e0e", "6f2919" : "5a0909" }, //red

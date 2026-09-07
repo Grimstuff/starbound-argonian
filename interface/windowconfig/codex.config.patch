@@ -1,0 +1,12 @@
+[		{
+			"op": "add",
+			"path": "/paneLayout/speciesTabs/buttons/-",
+			"value": {
+			"position": [4, 5],
+			"baseImage": "/interface/mt_codex/tab_argonian.png",
+			"baseImageChecked": "/interface/mt_codex/tab_argonian_select.png",
+			"pressedOffset": [0, 0],
+			"data": { "species": "argonian" }
+			}
+		}
+]

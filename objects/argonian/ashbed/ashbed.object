@@ -16,7 +16,7 @@
   "hylotlDescription" : "This bed looks nice enough, I guess.",
   "argonianDescription" : "A bed of Argonian craft that stands up like those of outlanders.",
   "dunmerDescription" : "A proper bed made of ashlandic wood, I guess they aren't all savages.",
-  "khajiitDescription" : "Ahh, a bed. Looks like it was made far from here though.",
+  "khajiitDescription" : "Ahh, a bed. Looks like it was made of a strange style though.",
 
   "objectType" : "loungeable",
   "sitFlipDirection" : true,
